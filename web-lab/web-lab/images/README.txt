@@ -1,0 +1,1 @@
+Put your images here (photo.jpg, logo.png, img1.jpg ... mobile1.jpg, laptop1.jpg, favicon.png)
